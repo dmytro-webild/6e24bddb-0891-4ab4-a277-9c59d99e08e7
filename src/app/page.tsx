@@ -30,8 +30,6 @@ export default function LandingPage() {
         <div id="nav" data-section="nav">
           <NavbarStyleApple
             navItems={[
-              { name: "About", id: "#about" },
-              { name: "Features", id: "#features" },
               { name: "Contact", id: "#contact" },
             ]}
             brandName="axionelAI"
@@ -47,7 +45,6 @@ export default function LandingPage() {
             imageAlt="artificial intelligence data background"
             buttons={[
               { text: "Get Started", href: "#contact" },
-              { text: "Learn More", href: "#about" },
             ]}
           />
         </div>
