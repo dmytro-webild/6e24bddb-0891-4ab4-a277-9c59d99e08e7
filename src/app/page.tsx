@@ -11,8 +11,12 @@ import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSp
 import MetricCardTwo from '@/components/sections/metrics/MetricCardTwo';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
+import Input from '@/components/form/Input';
+import { useState } from 'react';
 
 export default function LandingPage() {
+  const [email, setEmail] = useState('');
+
   return (
     <ThemeProvider
         defaultButtonVariant="bounce-effect"
@@ -29,11 +33,15 @@ export default function LandingPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
           <NavbarStyleApple
-            navItems={[
-              { name: "Sign Up", id: "#contact" },
-            ]}
+            navItems={[]}
             brandName="axionelAI"
           />
+        </div>
+        
+        <div className="px-6 py-4 flex justify-center bg-background">
+          <div className="w-full max-w-md">
+             <Input value={email} onChange={setEmail} placeholder="Ingresa tu correo" />
+          </div>
         </div>
 
         <div id="hero" data-section="hero">
@@ -43,9 +51,7 @@ export default function LandingPage() {
             description="axionelAI transforma datos sin procesar en previsión estratégica. Impulsando la innovación para la empresa moderna mediante modelos avanzados de aprendizaje automático."
             imageSrc="http://img.b2bpic.net/free-photo/3d-plexus-background-with-connecting-lines-dots_1048-11704.jpg"
             imageAlt="fondo de datos de inteligencia artificial"
-            buttons={[
-              { text: "Sign Up", href: "#contact" },
-            ]}
+            buttons={[]}
           />
         </div>
 
